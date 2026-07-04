@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js -> ToDo List </title>
+
+    <!-- css  -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- bootstrap  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css"
+        integrity="sha384-CfCrinSRH2IR6a4e6fy2q6ioOX7O6Mtm1L9vRvFZ1trBncWmMePhzvafv7oIcWiW" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body class="bg-dark d-flex justify-content-center align-items-center vh-100">
+
+    <div class="bg-info rounded p-4 w-50">
+        <h1 class="text-center pb-2">To Do List</h1>
+        <div class="d-flex">
+            <input type="text" class="form-control todo_inp" placeholder="لطفا کار مورد نظر را وارد کنید...">
+            <button class="btn btn-success px-5 add_btn">افزودن</button>
+        </div>
+
+        <div class="mt-5">
+            <ul class="list list-unstyled">
+                <li class="alert alert-light d-flex justify-content-between align-items-center">
+                    <span>test</span>
+                    <div>
+                        <button class="btn btn-success" onclick="doneTask(event)">انجام شده</button>
+                        <button class="btn btn-warning" onclick="doingTask(event)">در دست اقدام</button>
+                        <button class="btn btn-danger" onclick="deleteTask(event)">حذف</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="./app.js"></script>
+</body>
+
+</html>
